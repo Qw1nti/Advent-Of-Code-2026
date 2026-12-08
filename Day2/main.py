@@ -3,6 +3,12 @@ with open("Day2/input.txt") as f:
 
 roygbv = "roygbv"
 
+roygbvLonger = "oygbvr"
+
+input = sorted(input, reverse=True, key=roygbvLonger.index)
+
+print(input)
+
 count = 0
 
 distanceTotal = 0
@@ -19,7 +25,7 @@ for i in input:
         distanceFromLast = 6
 
     distanceTotal += distanceFromLast
+    print(i, " ", roygbv[count], "", count, distanceFromLast)
     distanceFromLast = 0
-    print(i, " ", roygbv[count], "", count)
 
 print(distanceTotal)
